@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8">
+  <title>ToDo PRO</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>ToDo PRO</h1>
+
+<div class="form">
+  <input type="text" id="taskInput" placeholder="Wpisz zadanie...">
+  
+  <select id="priority">
+    <option value="low">Niski</option>
+    <option value="medium">Średni</option>
+    <option value="high">Wysoki</option>
+  </select>
+
+  <button id="addBtn">Dodaj</button>
+</div>
+
+<div class="filters">
+  <button data-filter="all">Wszystkie</button>
+  <button data-filter="active">Aktywne</button>
+  <button data-filter="done">Wykonane</button>
+</div>
+
+<ul id="taskList"></ul>
+
+<div class="stats">
+  <p id="stats"></p>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>
